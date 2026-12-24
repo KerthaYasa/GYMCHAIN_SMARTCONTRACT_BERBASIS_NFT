@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a66"/>
+      <stop offset="1" stop-color="#1d5bb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.12" fill="none" stroke-width="2">
+    <path d="M-20 320 C 150 240, 300 420, 660 260"/>
+    <path d="M-20 340 C 150 260, 300 440, 660 280"/>
+    <path d="M-20 360 C 150 280, 300 460, 660 300"/>
+  </g>
+  <text x="40" y="80" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#ffffff">GYMCHAIN</text>
+  <text x="40" y="115" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#cfe0ff">Membership NFT</text>
+  <text x="40" y="340" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff">Paket Tahunan · 365 Hari</text>
+  <text x="40" y="370" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#cfe0ff">ERC-721 · Hardhat Local Network</text>
+  <!-- Ganti file ini dengan desain kartu Anda sendiri (SVG atau PNG). -->
+</svg>

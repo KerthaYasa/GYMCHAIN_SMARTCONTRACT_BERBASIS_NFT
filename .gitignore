@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.local
+shared/contract.json
+blockchain/artifacts/
+blockchain/cache/
+e2e-shots/
+blockchain/types/
+__pycache__/

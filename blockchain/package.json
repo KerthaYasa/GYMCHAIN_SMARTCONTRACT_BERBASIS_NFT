@@ -1,0 +1,23 @@
+{
+  "name": "gymchain-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat build",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "time": "hardhat run scripts/advance-time.js --network localhost",
+    "balances": "hardhat run scripts/check-balances.js --network localhost",
+    "inspect": "hardhat run scripts/inspect-nft.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "ethers": "^6.17.0",
+    "hardhat": "^3.21.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}
