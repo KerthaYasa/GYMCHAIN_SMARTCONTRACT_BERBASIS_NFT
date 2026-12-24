@@ -4,6 +4,11 @@ Prototipe keanggotaan gym berbasis NFT (ERC-721). Setiap membership adalah satu 
 
 ![Halaman utama](docs/screenshots/landing.png)
 
+##
+Anggota:
+I Komang Cahya Kertha Yasa  (2405551034)
+Trio Suro Wibowo            (2405551168)
+
 ## Daftar isi
 
 [Fitur](#fitur) · [Aturan bisnis](#aturan-bisnis) · [Arsitektur](#arsitektur) · [Instalasi](#instalasi) · [Menjalankan](#menjalankan) · [Alur demo](#alur-demo) · [API](#api) · [Pengujian](#pengujian) · [Masalah umum](#masalah-umum) · [Batasan](#batasan)
